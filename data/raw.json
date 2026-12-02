@@ -36,8 +36,8 @@
     "updated": "2026-11-25"
   },
   "RRPONTSYD": {
-    "value": 0.242,
-    "updated": "2026-11-30"
+    "value": 0.57,
+    "updated": "2026-12-01"
   },
   "EFFR": {
     "value": 3.89,
@@ -48,8 +48,8 @@
     "updated": "2026-11-30"
   },
   "ECBASSETSW": {
-    "value": 5923063.0,
-    "updated": "2026-11-20"
+    "value": 5917480.0,
+    "updated": "2026-11-27"
   },
   "JPNASSETSW": {
     "value": null,
@@ -92,8 +92,8 @@
     "updated": "2026-10-01"
   },
   "PAYEMS": {
-    "value": null,
-    "updated": null
+    "value": 159293.0,
+    "updated": "2026-10-01"
   },
   "AHETPI": {
     "value": 32.75,
@@ -112,12 +112,12 @@
     "updated": "2026-11-14"
   },
   "JTSJOL": {
-    "value": 7523.0,
-    "updated": "2026-09-01"
+    "value": 7739.0,
+    "updated": "2026-10-01"
   },
   "JTSQUR": {
     "value": 2.1,
-    "updated": "2026-09-01"
+    "updated": "2026-10-01"
   },
   "INDPRO": {
     "value": 102.2421,
@@ -265,7 +265,7 @@
   },
   "ECBDFR": {
     "value": 2.5,
-    "updated": "2026-11-30"
+    "updated": "2026-12-02"
   },
   "IRSTCB01GBM156N": {
     "value": null,
