@@ -1,27 +1,27 @@
 {
   "DGS2": {
-    "value": 4.69,
-    "updated": "2026-11-27"
+    "value": 4.74,
+    "updated": "2026-11-30"
   },
   "DGS5": {
-    "value": 4.74,
-    "updated": "2026-11-27"
+    "value": 4.76,
+    "updated": "2026-11-30"
   },
   "DGS10": {
-    "value": 4.94,
-    "updated": "2026-11-27"
+    "value": 4.93,
+    "updated": "2026-11-30"
   },
   "DGS30": {
-    "value": 5.33,
-    "updated": "2026-11-27"
+    "value": 5.31,
+    "updated": "2026-11-30"
   },
   "DFII10": {
-    "value": 2.79,
-    "updated": "2026-11-27"
+    "value": 2.78,
+    "updated": "2026-11-30"
   },
   "THREEFYTP10": {
-    "value": 0.8888,
-    "updated": "2026-11-20"
+    "value": 0.8733,
+    "updated": "2026-11-27"
   },
   "WALCL": {
     "value": 6732044.0,
@@ -40,12 +40,12 @@
     "updated": "2026-11-30"
   },
   "EFFR": {
-    "value": 3.88,
-    "updated": "2026-11-27"
+    "value": 3.89,
+    "updated": "2026-11-30"
   },
   "SOFR": {
-    "value": 3.98,
-    "updated": "2026-11-27"
+    "value": 4.03,
+    "updated": "2026-11-30"
   },
   "ECBASSETSW": {
     "value": 5923063.0,
@@ -168,8 +168,8 @@
     "updated": "2026-11-24"
   },
   "PCOPPUSDM": {
-    "value": 14473.05590909091,
-    "updated": "2026-09-01"
+    "value": 14507.9736363636,
+    "updated": "2026-10-01"
   },
   "DHHNGSP": {
     "value": 3.3,
@@ -184,8 +184,8 @@
     "updated": null
   },
   "NASDAQCOM": {
-    "value": 24479.21,
-    "updated": "2026-11-30"
+    "value": 24800.05,
+    "updated": "2026-12-01"
   },
   "RUT": {
     "value": null,
@@ -196,16 +196,16 @@
     "updated": null
   },
   "VIXCLS": {
-    "value": 23.81,
-    "updated": "2026-11-27"
+    "value": 21.96,
+    "updated": "2026-11-30"
   },
   "DTWEXBGS": {
     "value": 123.9881,
     "updated": "2026-11-27"
   },
   "NIKKEI225": {
-    "value": 60070.75,
-    "updated": "2026-11-30"
+    "value": 60355.85,
+    "updated": "2026-12-01"
   },
   "SHCOMP": {
     "value": null,
