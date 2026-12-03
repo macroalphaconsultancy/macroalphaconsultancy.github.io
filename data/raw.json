@@ -1,23 +1,23 @@
 {
   "DGS2": {
-    "value": 4.74,
-    "updated": "2026-11-30"
+    "value": 4.84,
+    "updated": "2026-12-01"
   },
   "DGS5": {
-    "value": 4.76,
-    "updated": "2026-11-30"
+    "value": 4.89,
+    "updated": "2026-12-01"
   },
   "DGS10": {
-    "value": 4.93,
-    "updated": "2026-11-30"
+    "value": 5.06,
+    "updated": "2026-12-01"
   },
   "DGS30": {
-    "value": 5.31,
-    "updated": "2026-11-30"
+    "value": 5.41,
+    "updated": "2026-12-01"
   },
   "DFII10": {
-    "value": 2.78,
-    "updated": "2026-11-30"
+    "value": 2.88,
+    "updated": "2026-12-01"
   },
   "THREEFYTP10": {
     "value": 0.8733,
@@ -41,11 +41,11 @@
   },
   "EFFR": {
     "value": 3.89,
-    "updated": "2026-11-30"
+    "updated": "2026-12-01"
   },
   "SOFR": {
-    "value": 4.03,
-    "updated": "2026-11-30"
+    "value": 4.02,
+    "updated": "2026-12-01"
   },
   "ECBASSETSW": {
     "value": 5917480.0,
@@ -160,32 +160,32 @@
     "updated": null
   },
   "DCOILWTICO": {
-    "value": 82.24,
-    "updated": "2026-11-24"
+    "value": 86.72,
+    "updated": "2026-12-01"
   },
   "DCOILBRENTEU": {
-    "value": 91.8,
-    "updated": "2026-11-24"
+    "value": 98.28,
+    "updated": "2026-12-01"
   },
   "PCOPPUSDM": {
     "value": 14507.9736363636,
     "updated": "2026-10-01"
   },
   "DHHNGSP": {
-    "value": 3.3,
-    "updated": "2026-11-24"
+    "value": 3.14,
+    "updated": "2026-12-01"
   },
   "SP500": {
-    "value": 7344.73,
-    "updated": "2026-11-30"
+    "value": 7401.26,
+    "updated": "2026-12-02"
   },
   "SP500REAL": {
     "value": null,
     "updated": null
   },
   "NASDAQCOM": {
-    "value": 24800.05,
-    "updated": "2026-12-01"
+    "value": 24689.01,
+    "updated": "2026-12-02"
   },
   "RUT": {
     "value": null,
@@ -196,16 +196,16 @@
     "updated": null
   },
   "VIXCLS": {
-    "value": 21.96,
-    "updated": "2026-11-30"
+    "value": 19.26,
+    "updated": "2026-12-01"
   },
   "DTWEXBGS": {
     "value": 123.9881,
     "updated": "2026-11-27"
   },
   "NIKKEI225": {
-    "value": 60355.85,
-    "updated": "2026-12-01"
+    "value": 60632.73,
+    "updated": "2026-12-02"
   },
   "SHCOMP": {
     "value": null,
