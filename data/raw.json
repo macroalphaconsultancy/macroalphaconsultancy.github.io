@@ -36,8 +36,8 @@
     "updated": "2026-11-25"
   },
   "RRPONTSYD": {
-    "value": 0.57,
-    "updated": "2026-12-01"
+    "value": 0.94,
+    "updated": "2026-12-03"
   },
   "EFFR": {
     "value": 3.89,
@@ -104,12 +104,12 @@
     "updated": "2026-10-01"
   },
   "ICSA": {
-    "value": 189000.0,
-    "updated": "2026-11-21"
+    "value": 181000.0,
+    "updated": "2026-11-28"
   },
   "CCSA": {
-    "value": 1697000.0,
-    "updated": "2026-11-14"
+    "value": 1730000.0,
+    "updated": "2026-11-21"
   },
   "JTSJOL": {
     "value": 7739.0,
@@ -137,7 +137,7 @@
   },
   "MORTGAGE30US": {
     "value": 7.21,
-    "updated": "2026-11-25"
+    "updated": "2026-12-03"
   },
   "HOUST": {
     "value": 1309.0,
@@ -265,7 +265,7 @@
   },
   "ECBDFR": {
     "value": 2.5,
-    "updated": "2026-12-02"
+    "updated": "2026-12-03"
   },
   "IRSTCB01GBM156N": {
     "value": null,
