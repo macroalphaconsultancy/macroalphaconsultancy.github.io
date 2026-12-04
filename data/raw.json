@@ -1,23 +1,23 @@
 {
   "DGS2": {
-    "value": 4.84,
-    "updated": "2026-12-01"
+    "value": 4.86,
+    "updated": "2026-12-02"
   },
   "DGS5": {
-    "value": 4.89,
-    "updated": "2026-12-01"
+    "value": 4.91,
+    "updated": "2026-12-02"
   },
   "DGS10": {
-    "value": 5.06,
-    "updated": "2026-12-01"
+    "value": 5.07,
+    "updated": "2026-12-02"
   },
   "DGS30": {
-    "value": 5.41,
-    "updated": "2026-12-01"
+    "value": 5.42,
+    "updated": "2026-12-02"
   },
   "DFII10": {
-    "value": 2.88,
-    "updated": "2026-12-01"
+    "value": 2.91,
+    "updated": "2026-12-02"
   },
   "THREEFYTP10": {
     "value": 0.8733,
@@ -41,11 +41,11 @@
   },
   "EFFR": {
     "value": 3.89,
-    "updated": "2026-12-01"
+    "updated": "2026-12-02"
   },
   "SOFR": {
-    "value": 4.02,
-    "updated": "2026-12-01"
+    "value": 3.99,
+    "updated": "2026-12-02"
   },
   "ECBASSETSW": {
     "value": 5917480.0,
@@ -184,8 +184,8 @@
     "updated": null
   },
   "NASDAQCOM": {
-    "value": 24689.01,
-    "updated": "2026-12-02"
+    "value": 24773.02,
+    "updated": "2026-12-03"
   },
   "RUT": {
     "value": null,
@@ -196,16 +196,16 @@
     "updated": null
   },
   "VIXCLS": {
-    "value": 19.26,
-    "updated": "2026-12-01"
+    "value": 18.38,
+    "updated": "2026-12-02"
   },
   "DTWEXBGS": {
     "value": 123.9881,
     "updated": "2026-11-27"
   },
   "NIKKEI225": {
-    "value": 60632.73,
-    "updated": "2026-12-02"
+    "value": 61609.9,
+    "updated": "2026-12-03"
   },
   "SHCOMP": {
     "value": null,
