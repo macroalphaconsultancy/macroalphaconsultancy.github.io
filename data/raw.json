@@ -24,20 +24,20 @@
     "updated": "2026-11-27"
   },
   "WALCL": {
-    "value": 6732044.0,
-    "updated": "2026-11-25"
+    "value": 6737773.0,
+    "updated": "2026-12-02"
   },
   "RESBALNS": {
     "value": 2799.719,
     "updated": "2020-08-01"
   },
   "WTREGEN": {
-    "value": 902038.0,
-    "updated": "2026-11-25"
+    "value": 962700.0,
+    "updated": "2026-12-02"
   },
   "RRPONTSYD": {
-    "value": 0.94,
-    "updated": "2026-12-03"
+    "value": 0.504,
+    "updated": "2026-12-04"
   },
   "EFFR": {
     "value": 3.89,
@@ -88,20 +88,20 @@
     "updated": "2026-10-01"
   },
   "UNRATE": {
-    "value": 4.1,
-    "updated": "2026-10-01"
+    "value": 4.0,
+    "updated": "2026-11-01"
   },
   "PAYEMS": {
-    "value": 159293.0,
-    "updated": "2026-10-01"
+    "value": 159209.0,
+    "updated": "2026-11-01"
   },
   "AHETPI": {
-    "value": 32.75,
-    "updated": "2026-10-01"
+    "value": 32.86,
+    "updated": "2026-11-01"
   },
   "CIVPART": {
-    "value": 61.9,
-    "updated": "2026-10-01"
+    "value": 61.8,
+    "updated": "2026-11-01"
   },
   "ICSA": {
     "value": 181000.0,
@@ -265,7 +265,7 @@
   },
   "ECBDFR": {
     "value": 2.5,
-    "updated": "2026-12-03"
+    "updated": "2026-12-04"
   },
   "IRSTCB01GBM156N": {
     "value": null,
